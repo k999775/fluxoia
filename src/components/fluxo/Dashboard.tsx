@@ -63,6 +63,14 @@ export function Dashboard({ user, txs, loading, error, onRetry, onAdd, onDelete,
           </ToggleGroup>
           <div className="ml-auto flex items-center gap-2 sm:ml-0">
             <span className="hidden text-sm text-muted-foreground md:inline">Olá, {user.name}</span>
+            <a
+  href="https://buy.stripe.com/test_9B66oHbHxdht2Fm4Dg9MY00"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="px-3 py-1.5 text-xs font-medium text-white bg-indigo-600 rounded-md hover:bg-indigo-700"
+>
+  Plano Pro (R$ 15,99/mês)
+</a>
             <Button variant="ghost" size="icon" onClick={onSignOut} aria-label="Sair"><LogOut className="size-4" /></Button>
           </div>
         </div>
